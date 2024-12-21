@@ -8,7 +8,7 @@ In the first week of school everyone got introduced to Fast forward, a group pro
 Process: 
 
 First as a team we all thought of topics/themes and wrote them on a white board and then choose one to continue. We all liked the topic of teleportation being possible in 2050 and decided to go with “What if teleportation was possible in 2050” . I liked this topic a lot because I felt like it could be the most realistic thing next to a world war or alien invasion.
-![dublin portal](https://www.google.com/imgres?q=dublin%20portal&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F90%2FNYC_Portal_%252851331%2529.jpg&imgrefurl=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FNew_York%25E2%2580%2593Dublin_Portal&docid=Gur87-8dzvTG7M&tbnid=L8jkPgav-AU0XM&vet=12ahUKEwjIxoKwtrmKAxUBRuUKHYg9OToQM3oECGMQAA..i&w=4542&h=3163&hcb=2&ved=2ahUKEwjIxoKwtrmKAxUBRuUKHYg9OToQM3oECGMQAA)
+![](imgs/projects.png)
  
 
 We all wrote some pros and cons about teleportation and I wrote “pro:faster travel, con: due to radiation your life span shortens”. 
