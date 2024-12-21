@@ -8,7 +8,7 @@ In the first week of school everyone got introduced to Fast forward, a group pro
 Process: 
 
 First as a team we all thought of topics/themes and wrote them on a white board and then choose one to continue. We all liked the topic of teleportation being possible in 2050 and decided to go with “What if teleportation was possible in 2050” . I liked this topic a lot because I felt like it could be the most realistic thing next to a world war or alien invasion.
-![](imgs/projects.png)
+
  
 
 We all wrote some pros and cons about teleportation and I wrote “pro:faster travel, con: due to radiation your life span shortens”. 
