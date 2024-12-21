@@ -24,6 +24,7 @@ Then we thought about how we were going to build the portal and I thought of usi
 This is our end product. We called it NS-swift since we think it would be the dutch to invent teleportation and it would be owned by NS and powered by sunlight (since the dutch have so much of it).
 
 ![lego portal 1](https://github.com/arthurjair/THE-MVP/blob/main/imgs/legoportal1.png)![lego portal 2](https://github.com/arthurjair/THE-MVP/blob/main/imgs/legoportal2.png)
+
 We also made a stop-motion video of a lego figuring using the NS-swift. Video on website! (link to website)
 
 ***
