@@ -11,6 +11,7 @@ First as a team we all thought of topics/themes and wrote them on a white board 
 ![dublin portal](https://github.com/arthurjair/THE-MVP/blob/main/imgs/dublinportal.png)
 
 We all wrote some pros and cons about teleportation and I wrote “pro:faster travel, con: due to radiation your life span shortens”.
+
 ![whiteboard pros&cons](https://github.com/arthurjair/THE-MVP/blob/main/imgs/whiteboardfoward.png) 
 
 My role in this project was more on how the teleportation portal would look and how we could build it for the presentation. 
