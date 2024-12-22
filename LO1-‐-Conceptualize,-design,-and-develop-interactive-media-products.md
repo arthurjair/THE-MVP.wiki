@@ -1,1 +1,2 @@
 * # [Fontys fastfoward](https://github.com/arthurjair/THE-MVP/wiki/FONTYS-FASTFOWARD)
+* # [Go IT on Wordpress](https://github.com/arthurjair/THE-MVP/wiki/FONTYS-FASTFOWARD)
