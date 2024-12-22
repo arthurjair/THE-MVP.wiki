@@ -10,3 +10,4 @@
 # LO1 - Conceptualize, design, and develop interactive media products
 * [Fontys fastfoward](https://github.com/arthurjair/THE-MVP/wiki/FONTYS-FASTFOWARD)
 * [Go IT on WordPress](https://github.com/arthurjair/THE-MVP/wiki/Go-IT-on-WordPress)
+* [YNOT? Studio Video](https://github.com/arthurjair/THE-MVP/wiki/YNOT%3F-studio-video)
