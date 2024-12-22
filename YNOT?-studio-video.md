@@ -9,7 +9,7 @@ Process:
 
 The thought of this had me intrigued and I started brainstorming video ideas. Since our brand was all about “doing what feels impossible” “why not?” I thought we needed to represent that through the video. Have to say since we couldn’t make our website due to project scheduling. I’m happy we made this quick video. 
 The premise of the video was an elevator pitch. Where we would have to be quick to win over the person as if we were in an elevator.
-[Link to studio video (mind the quality)](https://youtu.be/l-Yx67uIwgw)
+[Link to studio video](https://youtu.be/l-Yx67uIwgw)
 
 ***
 Reflection:
