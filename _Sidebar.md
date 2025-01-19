@@ -32,8 +32,8 @@
 
 # LO4 - Professional standards
 * [Go IT Library research](https://github.com/arthurjair/THE-MVP/wiki/Go-IT:-Library-Research)
-
-* [Involving Stakeholders](https://github.com/arthurjair/THE-MVP/wiki/Involving-stakeholders)
+* [Go IT Field Research](https://github.com/arthurjair/THE-MVP/wiki/Go-IT:-Field-Research)
+* [Passion Project Research](https://github.com/arthurjair/THE-MVP/wiki/Passion-Project:-Research)
 
 ***
 # LO5 - Personal leadership
