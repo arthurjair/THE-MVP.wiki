@@ -30,7 +30,7 @@
 ***
 
 # LO4 - Professional standards
-* [Go IT: Research, tests and feedback](https://github.com/arthurjair/THE-MVP/wiki/Go-IT-Research,-test-and-feedback)
+* [Go IT Library research](https://github.com/arthurjair/THE-MVP/wiki/Go-IT:-Library-Research)
 * [User Tests](https://github.com/arthurjair/THE-MVP/wiki/User-Tests)
 * [Involving Stakeholders](https://github.com/arthurjair/THE-MVP/wiki/Involving-stakeholders)
 
